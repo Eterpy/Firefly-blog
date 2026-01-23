@@ -6,26 +6,23 @@ import { fontConfig } from "./fontConfig";
 const SITE_LANG = "zh_CN";
 
 export const siteConfig: SiteConfig = {
-	title: "Eternge's blog",
-	subtitle: "Demo site",
-	site_url: "https://firefly.cuteleaf.cn",
+	title: "恒久小站",
+	subtitle: "Eternge Blog",
+	site_url: "https://blog.eternge.de",
 	description:
-		"Firefly 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。",
+		"恒久交替的博客，互联网的一小块自留地。大部分时间在写东西、看番、和各种「没什么用但很好玩」的自托管服务打架。",
 	keywords: [
 		"Firefly",
-		"Fuwari",
-		"Astro",
 		"ACGN",
 		"博客",
-		"技术博客",
 		"静态博客",
 	],
 
 	lang: SITE_LANG,
 
 	themeColor: {
-		hue: 165, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
-		fixed: false, // 对访问者隐藏主题色选择器
+		hue: 250, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
+		fixed: true, // 对访问者隐藏主题色选择器
 		defaultMode: "system", // 默认模式："light" 亮色，"dark" 暗色，"system" 跟随系统
 	},
 
@@ -45,18 +42,18 @@ export const siteConfig: SiteConfig = {
 	// { type: "image", value: "https://example.com/logo.png", alt: "Firefly Logo" }
 	navbarLogo: {
 		type: "image",
-		value: "/assets/images/LiuYingPure3.svg",
-		alt: "🍀",
+		value: "/assets/images/sakura.png",
+		alt: "あさくらとおる My Love",
 	},
-	navbarTitle: "Firefly", // 导航栏标题，可以设置为与 title 不同的值，如果不设置则使用 title
+	navbarTitle: "恒久交替", // 导航栏标题，可以设置为与 title 不同的值，如果不设置则使用 title
 	navbarWidthFull: false, // 全宽导航栏，导航栏是否占满屏幕宽度，true：占满，false：不占满
 
 	// 站点开始日期，用于统计运行天数
-	siteStartDate: "2025-01-01", // 请修改为你的站点实际开始日期，格式：YYYY-MM-DD
+	siteStartDate: "2025-12-05", // 请修改为你的站点实际开始日期，格式：YYYY-MM-DD
 
 	// bangumi配置
 	bangumi: {
-		userId: "1163581", // 在此处设置你的Bangumi用户ID
+		userId: "905325", // 在此处设置你的Bangumi用户ID
 	},
 
 	// 文章页底部的"上次编辑时间"卡片开关
@@ -97,9 +94,9 @@ export const siteConfig: SiteConfig = {
 		// 背景图片配置
 		src: {
 			// 桌面背景图片
-			desktop: "/assets/images/d1.webp",
+			desktop: "/assets/images/Luo_PC.png",
 			// 移动背景图片
-			mobile: "/assets/images/m3.webp",
+			mobile: "/assets/images/toru_mobile.jpg",
 		},
 
 		// Banner模式特有配置
@@ -113,15 +110,12 @@ export const siteConfig: SiteConfig = {
 				// 主页显示自定义文本（全局开关）
 				enable: true,
 				// 主页横幅主标题
-				title: "Lovely firefly!",
+				title: "Eternal Change",
 				// 主页横幅副标题
 				subtitle: [
-					"In Reddened Chrysalis, I Once Rest",
-					"From Shattered Sky, I Free Fall",
-					"Amidst Silenced Stars, I Deep Sleep",
-					"Upon Lighted Fyrefly, I Soon Gaze",
-					"From Undreamt Night, I Thence Shine",
-					"In Finalized Morrow, I Full Bloom",
+					"Més que un club",
+					"Forca Barca.",
+					"恒久的心愿，注定也只是心愿",
 				],
 				typewriter: {
 					//打字机开启 → 循环显示所有副标题
@@ -138,12 +132,12 @@ export const siteConfig: SiteConfig = {
 					mobile: true, // 移动端显示横幅图片来源文本
 				},
 				text: {
-					desktop: "Pixiv - 晚晚喵", // 桌面端要显示的来源文本
-					mobile: "Pixiv - KiraraShss", // 移动端要显示的来源文本
+					desktop: "Bilibili - 雨陌", // 桌面端要显示的来源文本
+					mobile: "闪耀色彩制作组", // 移动端要显示的来源文本
 				},
 				url: {
-					desktop: "https://www.pixiv.net/artworks/135490046", // 桌面端原始艺术品或艺术家页面的 URL 链接
-					mobile: "https://www.pixiv.net/users/42715864", // 移动端原始艺术品或艺术家页面的 URL 链接
+					desktop: "https://www.bilibili.com/video/BV1YtzrYVEnV/", // 桌面端原始艺术品或艺术家页面的 URL 链接
+					mobile: "https://hitasurakabegami.com/wp-content/uploads/2025/02/%E3%80%90iPhone%E3%80%9120-005%E3%80%90%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8C%EF%BC%81%E3%83%8E%E3%83%AD%E3%83%9E%E5%8F%B7%E3%80%91%E6%B5%85%E5%80%89-%E9%80%8F.jpg", // 移动端原始艺术品或艺术家页面的 URL 链接
 				},
 			},
 			navbar: {
