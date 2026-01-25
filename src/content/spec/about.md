@@ -1,37 +1,13 @@
 # 关于我 / About Me
+这里恒久交替！叫我恒久就好～✨
+感谢大家发现这个小站并且看到这里！宝宝们我爱你们😘
+目前喜欢折腾一些有意思的东西，特别是域名和VPS，搭建了一些自托管服务，以后会尝试写一些有意思的东西……等哪天心血来潮再慢慢加上来！
 
-你好！我是 **夏叶** ，一个在数字世界中默默无闻的一片叶子。
+KPOP & 地下偶像重度依赖 / 舞萌 & 中二节奏玩家 / 中八 & 斯诺克提升中 / CS2 D+ 选手 / 偶像大师闪耀色彩 / 喜欢接触更多有趣的东西！
 
-## 🛠️ 关于本站
+![img](https://pic.eternge.de/2026/01/25/6975edd4a6c65.png)
+欢迎大家来南京/苏州/上海线下找我玩！
 
-这个网站使用 **Astro** 框架构建，采用了 [Firefly](https://github.com/CuteLeaf/Firefly) 模板，Firefly 是基于 [Fuwari](https://github.com/saicaca/fuwari) 的二次开发。
-
-**Firefly** 是一款基于 Astro 框架和 Fuwari 模板开发的清新美观且现代化个人博客主题模板，专为技术爱好者和内容创作者设计。该主题融合了现代 Web 技术栈，提供了丰富的功能模块和高度可定制的界面，让您能够轻松打造出专业且美观的个人博客网站。
-
-
-**🖥️在线预览： [Firefly - Demo site](https://firefly.cuteleaf.cn/)**
-
-**🏠我的博客： [https://blog.cuteleaf.cn](https://blog.cuteleaf.cn/)**
-
-**📝Firefly使用文档： [https://docs-firefly.cuteleaf.cn](https://docs-firefly.cuteleaf.cn/)**
-
-**⭐Firefly开源地址：[https://github.com/CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly)** 
-
-**⭐Fuwari开源地址：[https://github.com/saicaca/fuwari](https://github.com/saicaca/fuwari)**
-
-::github{repo="CuteLeaf/Firefly"}
-
-::github{repo="saicaca/fuwari"}
-
-
-## 📫 联系方式
-
-如果你想和我交流技术问题，分享有趣的想法，或者只是想打个招呼，欢迎通过以下方式联系我：
-
-- 💻 **GitHub**: [CuteLeaf](https://github.com/CuteLeaf)
-- ✉️ **Email**: [xiaye@msn.com](mailto:xiaye@msn.com)
-
----
-
-*感谢你的来访！希望在这里能找到对你有用的内容！*
-
+想提建议/认识我/交流技术，点点关注不迷路：
+> 邮箱: eternal.change@outlook.com
+> Github: Eterpy
