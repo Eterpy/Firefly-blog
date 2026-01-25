@@ -1,7 +1,7 @@
 ---
 title: 大盘鸡挂载迁移教程
 published: 2025-12-20
-pinned: false
+pinned: true
 description: 大盘机数据盘永久挂载 & 1Panel、Docker 迁移教程
 tags: [VPS, 教程]
 category: 教程
@@ -10,6 +10,7 @@ draft: false
 
 ---
 【本文首发于 IDC Flare】
+
 最近购买了一些大盘鸡，发现几乎所有的机子数据盘都是需要手动挂载的，遂总结大盘鸡数据盘的挂载方式和`1Panel`以及`docker`的数据迁移。
 ### 挂载硬盘
 这部分主要就是两部分：创建挂载点 + 设置永久挂载（开机自动挂载）
