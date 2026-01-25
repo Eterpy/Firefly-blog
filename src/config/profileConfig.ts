@@ -6,7 +6,7 @@ export const profileConfig: ProfileConfig = {
 	// 名字
 	name: "恒久交替",
 	// 个人签名
-	bio: "欢迎来到我的博客nia~",
+	bio: "可惜人生 哪里寻个 读档重来键",
 
 	// 链接配置
 	// 已经预装的图标集：fa6-brands，fa6-regular，fa6-solid，material-symbols，simple-icons
@@ -30,7 +30,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Email",
 			icon: "fa6-solid:envelope",
-			url: "eternal.change@outlook.com",
+			url: "mailto:eternal.change@outlook.com",
 			showName: false,
 		},
 		{

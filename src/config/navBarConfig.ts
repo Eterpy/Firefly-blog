@@ -16,21 +16,27 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 	// 支持自定义导航栏链接,并且支持多级菜单
 	links.push({
-		name: "链接",
+		name: "我的网站",
 		url: "/links/",
 		icon: "material-symbols:link",
 		children: [
 			{
-				name: "GitHub",
-				url: "https://github.com/Eterpy",
+				name: "Nextcloud",
+				url: "https://cloud.eternge.de",
 				external: true,
-				icon: "fa6-brands:github",
+				icon: "/assets/images/nextcloud.svg",
 			},
 			{
-				name: "Bilibili",
-				url: "https://space.bilibili.com/38932988",
+				name: "兰空图床",
+				url: "https://img.eternge.de",
 				external: true,
-				icon: "fa6-brands:bilibili",
+				icon: "/assets/images/lsky.png",
+			},
+			{
+				name: "Komari Monitor",
+				url: "https://monitor.eternge.cc",
+				external: true,
+				icon: "fa-solid fa-server",
 			},
 		],
 	});

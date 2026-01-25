@@ -15,13 +15,17 @@ export const siteConfig: SiteConfig = {
 		"Firefly",
 		"ACGN",
 		"博客",
-		"静态博客",
+		"恒久交替",
+		"恒久",
+		"Eternge Blog",
+		"Eternge",
+		"Blog",
 	],
 
 	lang: SITE_LANG,
 
 	themeColor: {
-		hue: 250, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
+		hue: 220, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
 		fixed: true, // 对访问者隐藏主题色选择器
 		defaultMode: "system", // 默认模式："light" 亮色，"dark" 暗色，"system" 跟随系统
 	},
@@ -42,8 +46,8 @@ export const siteConfig: SiteConfig = {
 	// { type: "image", value: "https://example.com/logo.png", alt: "Firefly Logo" }
 	navbarLogo: {
 		type: "image",
-		value: "/assets/images/sakura.png",
-		alt: "あさくらとおる My Love",
+		value: "/assets/images/soyo.png",
+		alt: "soyoさん LOVE~",
 	},
 	navbarTitle: "恒久交替", // 导航栏标题，可以设置为与 title 不同的值，如果不设置则使用 title
 	navbarWidthFull: false, // 全宽导航栏，导航栏是否占满屏幕宽度，true：占满，false：不占满
@@ -108,7 +112,7 @@ export const siteConfig: SiteConfig = {
 
 			homeText: {
 				// 主页显示自定义文本（全局开关）
-				enable: true,
+				enable: false,
 				// 主页横幅主标题
 				title: "Eternal Change",
 				// 主页横幅副标题
