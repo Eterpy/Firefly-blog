@@ -36,7 +36,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				name: "Komari Monitor",
 				url: "https://monitor.eternge.cc",
 				external: true,
-				icon: "mage:server",
+				icon: "fa6-solid:server",
 			},
 		],
 	});
