@@ -25,7 +25,7 @@ export const zh_CN: Translation = {
 	[Key.guestbookCommentHint]:
 		"您还未在配置文件中启用评论系统，启用后访客才可在此留言",
 	[Key.friends]: "友链",
-	[Key.friendsDescription]: "我的宝宝们！认识你们真的太好了！",
+	[Key.friendsDescription]: "我的宝宝们！认识你们真的太好了🥰",
 	[Key.guestbook]: "树洞小屋",
 	[Key.guestbookDescription]: "欢迎大家留言✌️",
 	[Key.untitled]: "无标题",
