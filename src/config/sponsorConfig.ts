@@ -14,7 +14,7 @@ export const sponsorConfig: SponsorConfig = {
 	methods: [
 		{
 			name: "USDT",
-			icon: "/assets/images/sponsor/usdt.png",
+			icon: "token-branded:usdt",
 			qrCode: "/assets/images/sponsor/safepal.jpg", // 收款码图片路径（需要放在 public 目录下）
 			link: "",
 			description: "使用虚拟币支付 请务必确认地址和转账链是否正确",

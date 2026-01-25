@@ -24,19 +24,19 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				name: "Nextcloud",
 				url: "https://cloud.eternge.de",
 				external: true,
-				//icon: "/assets/images/nextcloud.svg",
+				icon: "simple-icons:nextcloud",
 			},
 			{
 				name: "兰空图床",
 				url: "https://img.eternge.de",
 				external: true,
-				//icon: "/assets/images/lsky.png",
+				icon: "mynaui:image",
 			},
 			{
 				name: "Komari Monitor",
 				url: "https://monitor.eternge.cc",
 				external: true,
-				//icon: "fa-solid fa-server",
+				icon: "mage:server",
 			},
 		],
 	});
