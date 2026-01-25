@@ -30,7 +30,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				name: "兰空图床",
 				url: "https://img.eternge.de",
 				external: true,
-				icon: "mynaui:image",
+				icon: "simple-icons:image",
 			},
 			{
 				name: "Komari Monitor",
