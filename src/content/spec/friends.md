@@ -13,8 +13,6 @@ description: "我爱的大家"
 站点名称: 恒久交替
 站点描述: 万物交替更迭，爱意恒久不息
 站点链接: https://blog.eternge.de
-头像链接: https://pic.eternge.de/2025/12/10/693954b68d088.jpg
-
 ```
 
 ## 💕申请友链

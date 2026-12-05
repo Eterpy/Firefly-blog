@@ -89,5 +89,3 @@ cat /etc/sing-box/list
 ```bash
 nano /var/www/clash-sub/sub.yaml
 ```
-
-![代理对比](https://pic.eternge.de/2025/12/10/6939177d52c87.png)
